@@ -1,0 +1,4 @@
+*.onnx
+*.onnx.data
+__pycache__/
+.venv/
